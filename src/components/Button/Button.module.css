@@ -1,0 +1,56 @@
+button {
+  padding: clamp(15px, 2vw, 20px) clamp(20px, 4vw, 60px);
+  font-size: clamp(16px, 2vw, 20px);
+  border-radius: 5px;
+  border: none;
+  background: var(--black);
+  color: var(--white);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--gray);
+    color: var(--black);
+  }
+
+  &:active {
+    background: var(--black);
+    color: var(--white);
+  }
+}
+
+/* Mobile M */
+@media (max-width: 375px) {
+  button {
+    width: 100%;
+  }
+}
+
+/* Mobile L */
+@media (max-width: 425px) {
+  button {
+    width: 100%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+}
+
+/* Laptop L */
+@media (min-width: 1440px) {
+  .content {
+    max-width: 50%;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1920px) {
+  .content {
+    max-width: 50%;
+  }
+}

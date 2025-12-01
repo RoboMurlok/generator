@@ -1,35 +1,65 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useEffect } from "react";
+import Hero_1 from "./components/Heros/Hero_1";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  useEffect(() => {
+    const themes = [
+      {
+        black: "black",
+        white: "whitesmoke",
+        gray: "gray",
+        bg: "lavender",
+        gradientHero: "linear-gradient(90deg, gold, goldenrod)"
+      },
+      {
+        black: "#111",
+        white: "#fafafa",
+        gray: "#555",
+        bg: "#f0f0f0",
+        gradientHero: "linear-gradient(90deg, lightgray, gray)"
+      },
+          {
+        black: "#c25050ff",
+        white: "#139b42ff",
+        gray: "#8a4d4dff",
+        bg: "#a18787ff",
+        gradientHero: "linear-gradient(90deg, lightgray, gray)"
+      },    {
+        black: "#401c66ff",
+        white: "#406b4dff",
+        gray: "#3e128bff",
+        bg: "#540d31ff",
+        gradientHero: "linear-gradient(90deg, lightgray, gray)"
+      },
+    ];
+
+    // 1. Пытаемся прочитать тему из localStorage
+    let themeIndex = sessionStorage.getItem("themeIndex");
+
+    // 2. Если темы нет → выбираем случайную и сохраняем
+    if (themeIndex === null) {
+      themeIndex = Math.floor(Math.random() * themes.length);
+      sessionStorage.setItem("themeIndex", themeIndex);
+    } else {
+      themeIndex = Number(themeIndex);
+    }
+
+    const theme = themes[themeIndex];
+
+    // 3. Применить все переменные в :root
+    for (let key in theme) {
+      document.documentElement.style.setProperty(`--${key}`, theme[key]);
+    }
+  }, []);
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="container">
+      <Hero_1 />
+    </div>
+  );
 }
 
-export default App
+export default App;
+
+
