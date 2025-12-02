@@ -5,7 +5,7 @@
   /* width: clamp(390px, 100%, 1440px); */
   height: 100vh;
   /* padding: clamp(32px, 3vw, 64px) clamp(10px, 3vw, 110px); */
-  padding: 60px 120px;
+  padding: 30px 120px;
   display: flex;
   justify-content: center;
   align-items: center;

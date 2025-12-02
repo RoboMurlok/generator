@@ -9,7 +9,9 @@
   --bgBtnHover: limegreen;
   --colorBtn: black;
   --colorBtnHover: white;
-  --bgHero: linear-gradient(90deg, gold, goldenrod);
+  --bgHero: linear-gradient(90deg, #ffd700, #daa520);
+  --bgBanner: linear-gradient(90deg, #990c0c #e42447);
+  --colorBanner: white;
 }
 
 * {
@@ -26,6 +28,12 @@ body {
 
 h1 {
   font-size: clamp(32px, 4vw, 72px);
+  color: var(--colorTitle);
+  line-height: 0.9;
+}
+
+h3 {
+  font-size: clamp(22px, 3vw, 28px);
   color: var(--colorTitle);
   line-height: 0.9;
 }

@@ -1,0 +1,89 @@
+header {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1920px;
+  /* width: clamp(390px, 100%, 1440px); */
+  height: 80px;
+  /* padding: clamp(32px, 3vw, 64px) clamp(10px, 3vw, 110px); */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: var(--bgHero);
+  border-bottom: 2px solid var(--bgBtn);
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: 700;
+  cursor: pointer;
+
+  & a {
+    color: var(--colorTitle);
+    transition: color 0.2s ease;
+  }
+
+  & a:hover {
+    color: var(--bgBtnHover);
+  }
+
+  & a:active {
+    color: var(--bgBtn);
+  }
+}
+
+nav {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+
+  & a {
+    color: var(--colorFont);
+    transition: color 0.2s ease;
+  }
+
+  & a:hover {
+    color: var(--bgBtnHover);
+    text-decoration: underline;
+  }
+
+  & a:active {
+    color: var(--bgBtn);
+  }
+}
+/* Mobile M */
+/* @media (max-width: 375px) {
+  button {
+    width: 100%;
+  }
+} */
+
+/* Mobile L */
+/* @media (max-width: 425px) {
+  button {
+    width: 100%;
+  }
+} */
+
+/* Tablet */
+/* @media (max-width: 768px) {
+} */
+
+/* Laptop */
+/* @media (max-width: 1024px) {
+} */
+
+/* Laptop L */
+/* @media (min-width: 1440px) {
+  .content {
+    max-width: 50%;
+  }
+} */
+
+/* Desktop */
+/* @media (min-width: 1920px) {
+  .content {
+    max-width: 50%;
+  }
+} */
